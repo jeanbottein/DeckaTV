@@ -1,6 +1,10 @@
 {
   "name": "deckatv",
   "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeanbottein/DeckaTV.git"
+  },
   "description": "Pair and control network TVs from your Steam machine, with auto HDMI input switching on dock. Pluggable per-brand drivers.",
   "type": "module",
   "scripts": {
